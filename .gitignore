@@ -1,0 +1,8 @@
+.env
+.venv
+.python-version
+pyproject.toml
+main.py
+uv.lock
+__pycache__/
+*.pyc
